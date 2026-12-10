@@ -1,0 +1,5 @@
+# Firmware notes
+
+The sketch preserves the behavior of the last supplied four-input/five-actuator version, with explanatory comments. Arduino UNO A4/A5 are reserved for I2C in this implementation. The fifth independent sensor is not implemented. The software variables `anguloActual` and `anguloObjetivo` are commanded positions, not actual measured joint angles. The two endpoints are rejected if the ADC change is below 20 counts. The original pulse bounds (110–510 PCA9685 counts at nominal 50 Hz) and 0–180 degree command interval have not been verified against physical travel. Recalibration does not automatically disable previously issued PWM output. Diagnostic serial output is scheduled every 300 ms and cannot establish latency below 150 ms. The sketch has not been compiled against the real Arduino toolchain or tested on the physical hand in this package.
+
+For the required five independent commands, revise the hardware input architecture and the firmware together; do not claim compliance based on the five servo outputs alone.

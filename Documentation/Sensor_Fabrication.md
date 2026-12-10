@@ -1,0 +1,3 @@
+# Graphite flex sensors
+
+Reported materials: 8B STAEDTLER pencil graphite on Fandeli A-99 fine sandpaper; aluminum foil and adhesive aluminum tape for contacts; bond paper, mounting thimbles and rings, and liquid silicone. The supplied manuscript identifies graphite deposition on sandpaper as the investigated approach. Exact grit, sensor dimensions, number of deposition passes, electrode spacing, encapsulation method and curing conditions were not provided. Record those parameters from the real fabrication process and include photographs. Characterize resistance versus angle separately for each sensor. Do not infer the sensor gauge factor without strain measurements.

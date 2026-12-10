@@ -1,0 +1,634 @@
+%  LaTeX support: latex@mdpi.com 
+%  For support, please attach all files needed for compiling as well as the log file, and specify your operating system, LaTeX version, and LaTeX editor.
+
+%=================================================================
+\documentclass[journal,article,submit,moreauthors]{Definitions/mdpi} 
+%\documentclass[journal,article,submit,moreauthors,unicode]{Definitions/mdpi} % Fo
+
+%---------
+% article
+%---------
+% The default type of manuscript is "article", but can be replaced by: 
+% abstract, addendum, article, benchmark, book, bookreview, briefcommunication, briefreport, casereport, changes, clinicopathologicalchallenge, comment, commentary, communication, conceptpaper, conferenceproceedings, correction, conferencereport, creative, datadescriptor, discussion, entry, expressionofconcern, extendedabstract, editorial, essay, erratum, fieldguide, hypothesis, interestingimages, letter, meetingreport, monograph, newbookreceived, obituary, opinion, proceedingpaper, projectreport, reply, retraction, review, perspective, protocol, shortnote, studyprotocol, supfile, systematicreview, technicalnote, viewpoint, guidelines, registeredreport, tutorial, giantsinurology, urologyaroundtheworld, patentsummary
+
+% supfile = supplementary materials
+
+%----------
+% submit
+%----------
+% The class option "submit" will be changed to "accept" by the Editorial Office when the paper is accepted. This will only make changes to the frontpage (e.g., the logo of the journal will get visible), the headings, and the copyright information. Also, line numbering will be removed. Journal info and pagination for accepted papers will also be assigned by the Editorial Office.
+
+%------------------
+% moreauthors
+%------------------
+% If there is only one author the class option oneauthor should be used. Otherwise use the class option moreauthors.
+
+%=================================================================
+% MDPI internal commands - do not modify
+\firstpage{1} 
+\makeatletter 
+\setcounter{page}{\@firstpage} 
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\copyrightyear{2026}
+%\externaleditor{Firstname Lastname} % More than 1 editor, please add `` and '' before the last editor name
+\datereceived{ } 
+\daterevised{ } % Comment out if no revised date
+\dateaccepted{ } 
+\datepublished{ } 
+%\datecorrected{} % For corrected papers: "Corrected: XXX" date in the original paper.
+%\dateretracted{} % For retracted papers: "Retracted: XXX" date in the original paper.
+%\doinum{} % Used for some special journals, like molbank
+%\pdfoutput=1 % Uncommented for upload to arXiv.org
+%\CorrStatement{yes}  % For updates
+%\longauthorlist{yes} % For many authors that exceed the left citation part
+%\IsAssociation{yes} % For association journals
+
+%=================================================================
+% Add packages and commands here. The following packages are loaded in our class file: fontenc, inputenc, calc, indentfirst, fancyhdr, graphicx, epstopdf, lastpage, ifthen, float, amsmath, amssymb, lineno, setspace, enumitem, mathpazo, booktabs, titlesec, etoolbox, tabto, xcolor, colortbl, soul, multirow, microtype, tikz, totcount, changepage, attrib, upgreek, array, tabularx, pbox, ragged2e, tocloft, marginnote, marginfix, enotez, amsthm, natbib, hyperref, cleveref, scrextend, url, geometry, newfloat, caption, draftwatermark, seqsplit
+% cleveref: load \crefname definitions after \begin{document}
+
+%=================================================================
+% Please use the following mathematics environments: Theorem, Lemma, Corollary, Proposition, Characterization, Property, Problem, Example, ExamplesandDefinitions, Hypothesis, Remark, Definition, Notation, Assumption
+%% For proofs, please use the proof environment (the amsthm package is loaded by the MDPI class).
+
+%=================================================================
+% Full title of the paper (Capitalized)
+\Title{Graphite-based Flexosensors Using Fine Sandpaper for Automatic Linear-Regresion-based Analysis of Finger Flexion.}
+
+% Author Orchid ID: enter ID or remove command
+\newcommand{\orcidauthorA}{0009-0001-6784-692X} % Add \orcidA{} behind the author's name
+\newcommand{\orcidauthorB}{0000-0000-0000-000X} % Add \orcidB{} behind the author's name
+\newcommand{\orcidauthorC}{0000-0000-0000-000X}
+
+% Authors, for the paper (add full first names)
+\Author{Dennis Benavides \textsuperscript{1}\orcidA{}, Eduardo Armas \textsuperscript{2}\orcidB{} and Steeven Eugenio \textsuperscript{2,}*\orcidC{}}
+
+%\longauthorlist{yes}
+
+% MDPI internal command: Authors, for metadata in PDF
+\AuthorNames{Dennis Benavides, Eduardo Armas and Steeven Eugenio}
+
+% Affiliations / Addresses (Add [1] after \address if there is only one affiliation.)
+\address{%
+\textsuperscript{1} \quad Affiliation 1; e-mail@e-mail.com\\
+\textsuperscript{2} \quad Affiliation 2; e-mail@e-mail.com}
+
+% Contact information of the corresponding author
+\corres{Correspondence: e-mail@e-mail.com; Tel.: (optional; include country code; if there are multiple corresponding authors, add author initials) +xx-xxxx-xxx-xxxx (F.L.)}
+
+% Current address and/or shared authorship
+%\firstnote{Current address: Affiliation.}  
+% Current address should not be the same as any items in the Affiliation section.
+
+%\secondnote{These authors contributed equally to this work.}
+% The commands \thirdnote{} till \eighthnote{} are available for further notes.
+
+%\simplesumm{} % Simple summary
+
+%\conference{} % An extended version of a conference paper
+
+% Abstract (Do not insert blank lines, i.e. \\) 
+\abstract{A single paragraph of about 200 words maximum. For research articles, abstracts should give a pertinent overview of the work. We strongly encourage authors to use the following style of structured abstracts, but without headings: (1) Background: Place the question addressed in a broad context and highlight the purpose of the study. (2) Methods: Briefly describe the main methods or treatments applied. (3) Results: Summarize the article’s main findings. (4) Conclusions: Indicate the main conclusions or interpretations. The abstract should be an objective representation of the article and it must not contain results that are not presented and substantiated in the main text and should not exaggerate the main~conclusions.}
+
+% Keywords
+\keyword{keyword 1; keyword 2; keyword 3 (List three to ten pertinent keywords specific to the article; yet reasonably common within the subject discipline.)} 
+
+% The fields PACS, MSC, and JEL may be left empty or commented out if not applicable
+%\PACS{J0101}
+%\MSC{}
+%\JEL{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Diversity
+%\LSID{\url{http://}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Applied Sciences
+%\featuredapplication{Authors are encouraged to provide a concise description of the specific application or a potential application of the work. This section is not mandatory.}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Data
+%\dataset{DOI number or link to the deposited data set if the data set is published separately. If the data set shall be published as a supplement to this paper, this field will be filled by the journal editors. In this case, please submit the data set as a supplement.}
+%\datasetlicense{License under which the data set is made available (CC0, CC-BY, CC-BY-SA, CC-BY-NC, etc.)}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal BioTech, Fishes, Neuroimaging and Toxins
+%\keycontribution{The breakthroughs or highlights of the manuscript. Authors can write one or two sentences to describe the most important part of the paper.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Encyclopedia
+%\encyclopediadef{For entry manuscripts only: please provide a brief overview of the entry title instead of an abstract.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Different journals have different requirements. Please check the specific journal guidelines in the "Instructions for Authors" on the journal's official website.
+%\addhighlights{%
+%This is an optional section, the goal of which is to increase the discoverability and readability of the article via search engines and other scholars. Highlights should not be a copy of the abstract, but a simple overview allowing the reader to quickly and simply find out what the article is about and what can be cited from it. Each of these parts should be up to 2~bullet points.
+%\minisec{What are the main findings?}
+% \begin{itemize}[nosep]
+% \item First bullet.
+% \item Second bullet.
+% \end{itemize}
+%\minisec{What are the implications of the main findings?}
+% \begin{itemize}[nosep]
+% \item First bullet.
+% \item Second bullet.
+% \end{itemize}
+%}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Introduction}
+
+Flexible piezoresistive sensors have gained considerable attention in wearable electronics, soft robotics, biomedical devices, and human-machine interfaces due to their ability to convert mechanical deformation into measurable electrical resistance changes. Their operating principle is based on variations in the electrical properties of a conductive material under mechanical strain, which can result from changes in its geometry, conductive pathways, and interparticle interactions. In particular, carbon-based piezoresistive materials exhibit resistance variations through the formation, disruption, and rearrangement of conductive networks during deformation \cite{Tabrizi,Khan,Shahabuddin}. Their sensitivity is commonly characterized by the gauge factor (GF), defined as the ratio between the relative resistance change and the applied strain \cite{Tabrizi,Khan,Deluca}. These characteristics make flexible resistive sensors suitable for applications requiring lightweight, inexpensive, and adaptable deformation monitoring.
+
+In robotic systems, these sensors provide a practical approach to estimating joint displacement and finger configuration, enabling proprioceptive feedback and closed-loop motion control. Their integration into robotic hands can improve the correspondence between mechanical movement and electronic control, particularly in systems based on flexible or tendon-driven actuation \cite{Devaraj,Deluca,Karipoth}. That is why carbon-based compounds such as graphite, graphene, carbon black, and carbon nanotubes are attractive because of their electrical conductivity, tunable properties, and compatibility with relatively simple manufacturing \cite{Karipoth,Devaraj}. Pencil-on-paper (PoP) sensors have demonstrated promising low-cost fabrication in less than five minutes at a cost of USD 0.10 per unit \cite{Liao}.
+
+However, reliable homemade piezoresistive sensor's electrical response depends on the conductive material composition, deposition uniformity, substrate properties, and mechanical interaction between the conductive layer and the supporting material. In pencil-based sensors, graphite content and pencil grade influence the density of conductive pathways, directly affecting baseline resistance and sensitivity \cite{Khan,Shahabuddin,Kaviguru}. Furthermore, manually controlled deposition introduces variability in coating thickness and graphite distribution, resulting in differences between sensors \cite{[Liao,Kaviguru}. Mechanical deformation can also produce irreversible rearrangements and microcracks within the conductive network. Although these mechanisms may enhance sensitivity, they can simultaneously contribute to nonlinear responses, hysteresis, baseline drift, and reduced long-term stability \cite{Liao,Nawi}. Consequently, achieving an appropriate balance between sensitivity, repeatability, mechanical durability, and electrical stability remains a fundamental challenge in the development of graphite-based flexible sensors.
+
+\subsection{State of the Art}
+
+Previous studies have explored different strategies to address these limitations, including the optimization of graphite concentration and deposition passes, the incorporation of polymer matrices, and the use of protective or adhesive layers. 
+
+For example, pencil-based sensors have demonstrated that increasing graphite deposition generally reduces initial resistance by improving conductive network connectivity, although this may also decrease sensitivity \cite{Khan,Shahabuddin,Kaviguru}. Alternative approaches based on elastomeric substrates and carbon-based composites have investigated improved mechanical adaptability and conductive network recovery \cite{Karipoth,Deluca,Devaraj}. Nevertheless, their fabrication procedures are generally more complex than direct pencil deposition. These findings highlight the importance of selecting suitable substrate materials and controlling the fabrication process to obtain reproducible electrical and mechanical performance.
+
+Regarding substrate selection, most reported pencil-on-paper sensors have been fabricated using conventional printing or office paper, while alternative carbon-based sensors have employed polymeric materials such as polyethylene, PDMS, Ecoflex, and Dragon Skin \cite{Liao,Khan,Kaviguru,Nawi,Shahabuddin,Karipoth,Deluca,Devaraj}. Paper provides a flexible, porous fibrous structure that can facilitate graphite deposition and mechanical retention. However, substrate properties, including surface morphology, thickness, stiffness, and strain-transfer characteristics, can significantly influence sensor sensitivity and deformation behavior \cite{Tabrizi,Deluca}. Although surface texturing has been explored to improve conductive material anchoring in elastomer-based sensors, the influence of substrate roughness remains dependent on the material and fabrication approach \cite{Karipoth}.
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\begin{table}[H]
+\caption{Reported fabrication approaches and performance of graphite-based and related carbon-based flexible sensors. Values are those reported by the original authors; n.r. = not reported.\label{tab:soa}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\small
+\begin{tabularx}{\fulllength}{L L L L c}
+\toprule
+\textbf{Approach} & \textbf{Conductive material / substrate} & \textbf{Fabrication and geometry} & \textbf{Sensitivity and bending/stretch cycles} & \textbf{Ref.}\\
+\midrule
+PoP, 2B
+& 2B graphite on Xerox paper
+& 10 ruler-guided passes; 5 $\times$ 40 mm; Ag-paste electrodes
+& GF $\approx$ 60.6 ($\pm$0.22\% strain); 150.5 (compressive, $\geq$0.32\%); up to 536.6 (tensile, $>$0.32\%). $>$10,000 cycles at $\pm$0.32\% strain
+& \cite{Liao}\\
+\midrule
+PoP, grade comparison
+& HB, 2B, 4B and 9B graphite on A4 paper
+& 70 $\times$ 10 mm; 5 traces to cover the area (4B tested with 5--20 layers); copper-tape contacts
+& Tension: HB 5.8, 2B 4.5, 4B 0.122, 9B 0.019 M$\Omega$/mm. Compression: 5.1, 2.9, 0.027, 0.011 M$\Omega$/mm (not dimensionless GF). Cycles n.r.
+& \cite{Khan}\\
+\midrule
+PoP, finger sensing
+& HB and 8B graphite on A4 80 gsm paper
+& 50 $\times$ 5 and 30 $\times$ 5 mm; 10 or 20 traces; Wheatstone bridge and instrumentation amplifier
+& Finger, HB 50 $\times$ 5 mm: 179.88 to 109.09 k$\Omega$ (straight to bent). 20 repeated measurements per position; cycle life n.r.
+& \cite{Kaviguru}\\
+\midrule
+PoP, deflection and finger
+& 2B graphite on 100 gsm paper
+& 7.5 $\times$ 2 cm; 10--15 passes; copper-plate electrodes; LCR meter
+& $\Delta R/R = 0.077\theta + 0.218$ (\%), $R^2 = 0.991$, 0--60$^\circ$ ($\Delta R/R \approx$ 4.8\% at 60$^\circ$). Cycles n.r.
+& \cite{Nawi}\\
+\midrule
+PoP, graphite fraction and substrate
+& 2B--6B graphite (74--84\%) on A4 paper and polyethylene
+& Paper-clip contacts; 45 k$\Omega$ voltage divider; ATmega328P
+& Plastic more sensitive than paper (no GF given). Cycles n.r.
+& \cite{Shahabuddin}\\
+\midrule
+Graphite paste on elastomer
+& Graphite, ethyl cellulose and terpineol on Velcro-textured Ecoflex 00-30
+& 4.5 $\times$ 1 cm; Ag paste and Cu wire; Ecoflex encapsulation
+& GF $\approx$ 3854 $\pm$ 55 at 24\% strain; $>$100 at 0--7\% strain. 250 cycles at 20\% strain
+& \cite{Karipoth}\\
+\midrule
+LIG in silicone
+& Laser-induced graphene (from PI) transferred to Dragon Skin
+& U-shaped track; Ag-paste contacts; voltage divider
+& GF = 87.5 $\pm$ 1.83 (linear to 30\% strain); linear to 110$^\circ$ in a finger. $>$10,000 cycles at 20\% strain
+& \cite{Deluca}\\
+\midrule
+Carbon black / Ecoflex
+& Carbon black (12.5--20 wt\%) in Ecoflex 00-30
+& 3D-printed serpentine, 205 mm long, embedded in Ecoflex
+& GF 1.58--1.75 at 250\% strain. Cycles n.r. (3 flexion cycles in exoskeleton test)
+& \cite{Devaraj}\\
+\midrule
+MWCNT / Ecoflex
+& MWCNT (5.56--6.25 wt\%) in Ecoflex 00-30
+& Same printing process
+& GF 1--1.5 at 200\% strain. Cycles n.r.
+& \cite{Devaraj}\\
+\midrule
+GNP / Ecoflex
+& Graphene nanoplatelets (16.67--20 wt\%) in Ecoflex 00-30
+& Same printing process
+& GF 1.65--1.72 at 200\% strain. Cycles n.r.
+& \cite{Devaraj}\\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}
+\tablefooter{}
+\end{table}
+
+
+In this context, fine sandpaper represents a new but insufficiently investigated substrate for graphite-based piezoresistive sensors. Its abrasive surface may promote mechanical retention of deposited graphite particles; however, its influence on conductive network formation, resistance variation during bending, hysteresis, and long-term stability has not been experimentally established in the literature. Moreover, its surface and mechanical characteristics introduce questions regarding graphite distribution, adhesion, and strain transfer. Therefore, investigating graphite deposition on fine sandpaper may provide an alternative fabrication strategy using inexpensive and readily available materials.
+
+Accordingly, this study investigates the development and electrical behavior of a homemade graphite-based piezoresistive flex sensor fabricated by depositing graphite from an 8B pencil onto a fine sandpaper substrate. The influence of graphite deposition on the initial electrical resistance and bending-induced resistance variation is examined, with particular attention to the potential of this approach for low-cost finger-position sensing in an ESP32-controlled robotic hand. This investigation aims to contribute to the development of accessible fabrication methods for flexible resistive sensors and to assess the suitability of sandpaper as an alternative substrate for robotic motion detection.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Materials and Real Cost}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+
+\begin{table}[H]
+\caption{Materials and actual costs (USD) of the graphite-based flex sensors and the 3D-printed robotic hand.\label{tab:materials}}
+\small
+\begin{tabularx}{\textwidth}{L L r}
+\toprule
+\textbf{Component} & \textbf{Description} & \textbf{Cost (USD)}\\
+\midrule
+\multicolumn{3}{l}{\textit{Flex sensors}}\\
+Substrate & Fandeli A-99 sandpaper, 23 $\times$ 28 cm & 0.40\\
+Conductive material & STAEDTLER 8B pencil & 2.25\\
+Electrodes & Aluminum foil sheet, 30 $\times$ 30 cm & 0.06\\
+Electrode fixing & Aluminum adhesive tape, 5 $\times$ 10 cm & 0.09\\
+Connections & 20 male--male and 20 male--female jumper wires & 1.50\\
+Cutting tool & Artesco utility knife & 0.50\\
+Backing layer & A4 bond paper & 0.00\\
+Sensor mounting & Finger thimbles and hand rings & 1.00\\
+Encapsulation & LANCER liquid silicone, 100 mL & 0.55\\
+\midrule
+\multicolumn{2}{l}{\textbf{Subtotal, flex sensors}} & \textbf{6.35}\\
+\midrule
+\multicolumn{3}{l}{\textit{3D-printed robotic hand}}\\
+Structure & White PLA filament, 1 kg, 1.75 mm & 15.00\\
+Tendons & Nylon thread, 0.45 mm $\times$ 1000 m & 1.40\\
+Fixing & Double-sided tape & 0.86\\
+Connections & 20 male--male and 20 male--female jumper wires & 1.50\\
+Actuators & 5 SG90 9 g micro servo motors & 22.50\\
+Microcontroller & Arduino UNO & 9.00\\
+Servo driver & PCA9685 PWM module, 16 channels, 12 bit & 6.00\\
+Resistors & 5 resistors, 200 $\Omega$ & 0.25\\
+Power supply & 5 V charger with cable & 4.00\\
+\midrule
+\multicolumn{2}{l}{\textbf{Subtotal, robotic hand}} & \textbf{60.51}\\
+\midrule
+\multicolumn{2}{l}{\textbf{Total}} & \textbf{66.86}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\caption{Equipment and software used in the experiments.\label{tab:equipment}}
+\small
+\begin{tabularx}{\textwidth}{L L L}
+\toprule
+\textbf{Equipment / software} & \textbf{Model / version} & \textbf{Purpose}\\
+\midrule
+Digital multimeter & ZOYI ZT101 & Resistance measurement of the flex sensors\\
+Computer & (model and specifications) & Data acquisition, processing and linear-regression analysis\\
+Microcontroller board & Arduino UNO & Sensor reading and servo control\\
+Programming environment & Arduino IDE 1.x (give exact version) & Firmware development and serial monitoring\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Results}
+
+This section may be divided by subheadings. It should provide a concise and precise description of the experimental results, their interpretation, and the experimental conclusions that can be drawn.
+
+\subsection{Subsection}
+\subsubsection{Subsubsection}
+
+Bulleted lists look like this:
+\begin{itemize}
+\item	First bullet;
+\item	Second bullet;
+\item	Third bullet.
+\end{itemize}
+
+Numbered lists can be added as follows:
+\begin{enumerate}
+\item	First item; 
+\item	Second item;
+\item	Third item.
+\end{enumerate}
+
+The text continues here.
+
+\subsection{Figures, Tables and Schemes}
+
+All figures and tables should be cited in the main text as Figure~\ref{fig1}, Table~\ref{tab1}, etc.
+
+\begin{figure}[H]
+\includegraphics[width=8.0 cm]{Definitions/logo-mdpi}
+\caption{This is a figure. Schemes follow the same formatting.\label{fig1}}
+\end{figure}   
+\unskip
+
+\begin{table}[H] 
+%\small % Change table font size
+\caption{This is a table caption. Tables should be placed in the main text near the first time they are~cited.\label{tab1}}
+\begin{tabularx}{\textwidth}{CCC}
+\toprule
+\textbf{Title 1}	& \textbf{Title 2}	& \textbf{Title 3}\\
+\midrule
+Entry 1		& Data			& Data\\
+Entry 2		& Data			& Data \textsuperscript{1}\\
+\bottomrule
+\end{tabularx}
+\tablefooter{\textsuperscript{1} Tables may have a footer.}
+\end{table}
+
+The text continues here (Figure~\ref{fig2} and Table~\ref{tab2}).
+
+% Example of a figure that spans the whole page width and with subfigures. The same concept works for tables, too.
+\begin{figure}[H]
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\subfloat[\centering]{\includegraphics[width=7.0cm]{Definitions/logo-mdpi}}
+%\hfill
+\subfloat[\centering]{\includegraphics[width=7.0cm]{Definitions/logo-mdpi}}\\
+\subfloat[\centering]{\includegraphics[width=7.0cm]{Definitions/logo-mdpi}}
+%\hfill
+\subfloat[\centering]{\includegraphics[width=7.0cm]{Definitions/logo-mdpi}}
+\end{adjustwidth}
+\caption{This is a wide figure. Schemes follow the same formatting. If there are multiple panels, they should be listed as follows: (\textbf{a}) Description of what is contained in the first panel. (\textbf{b}) Description of what is contained in the second panel. (\textbf{c}) Description of what is contained in the third panel. (\textbf{d}) Description of what is contained in the fourth panel. Figures should be placed in the main text near the first time they are cited.\label{fig2}}
+\end{figure} 
+
+\begin{table}[H]
+\caption{This is a wide table. Tables should be placed in the main text near the first time they are~cited.\label{tab2}}
+	\begin{adjustwidth}{-\extralength}{0cm}
+		\begin{tabularx}{\fulllength}{CCCC}
+			\toprule
+			\textbf{Title 1}	& \textbf{Title 2}	& \textbf{Title 3}     & \textbf{Title 4}\\
+			\midrule
+\multirow[m]{3}{*}{Entry 1 *}	& Data			& Data			& Data\\
+			  	                   & Data			& Data			& Data\\
+			             	      & Data			& Data			& Data\\
+                   \midrule
+\multirow[m]{3}{*}{Entry 2}    & Data			& Data			& Data\\
+			  	                  & Data			& Data			& Data\\
+			             	     & Data			& Data			& Data\\
+			\bottomrule
+		\end{tabularx}
+	\end{adjustwidth}
+\tablefooter{* Tables may have a footer.}
+\end{table}
+
+%\begin{listing}[H]
+%\caption{Title of the listing}
+%\rule{\columnwidth}{1pt}
+%\raggedright Text of the listing. In font size footnotesize, small, or normalsize. Preferred format: left aligned and single spaced. Preferred border format: top border line and bottom border line.
+%\rule{\columnwidth}{1pt}
+%\end{listing}
+
+Text.
+
+Text.
+
+\subsection{Formatting of Mathematical Components}
+
+This is example 1 of an equation:
+\begin{equation}
+a = 1,
+\end{equation}
+the text following an equation need not be a new paragraph if it continues a sentence. Please punctuate equations as regular text.
+
+This is example 2 of an equation:
+\begin{adjustwidth}{-\extralength}{0cm}
+\begin{equation}
+a = b + c + d + e + f + g + h + i + j + k + l + m + n + o + p + q + r + s + t + u + v + w + x + y + z
+\end{equation}
+\end{adjustwidth}
+
+If the text following an equation starts a new sentence, it should be a new paragraph. Please punctuate equations as regular text.
+
+%% Example of a page in landscape format (with table and table footnote).
+%\startlandscape
+%\begin{table}[H] %% Table in wide page
+%\caption{This is a very wide table.\label{tab3}}
+%	\begin{tabularx}{\textwidth}{CCCC}
+%		\toprule
+%		\textbf{Title 1}	& \textbf{Title 2}	& \textbf{Title 3}	& \textbf{Title 4}\\
+%		\midrule
+%		Entry 1		& Data			& Data			& This cell has some longer content that runs over two lines.\\
+%		Entry 2		& Data			& Data			& Data\textsuperscript{1}\\
+%		\bottomrule
+%	\end{tabularx}
+%	\begin{adjustwidth}{+\extralength}{0cm}
+%     \tablefooter{\textsuperscript{1} This is a table footnote.}
+%	\end{adjustwidth}
+%\end{table}
+%\finishlandscape
+
+Theorem-type environments (including propositions, lemmas, corollaries, etc.) can be formatted as follows:
+%% Example of a theorem:
+\begin{Theorem}
+Example text of a theorem. Theorems, propositions, lemmas, etc., should be numbered sequentially (i.e., Proposition 2 follows Theorem 1). Examples or Remarks use the same formatting, but should be numbered separately, so a document may contain Theorem 1, Remark 1 and Example~1.
+\end{Theorem}
+
+The text continues here. Proofs must be formatted as follows:
+
+%% Example of a proof:
+\begin{proof}[Proof of Theorem 1]
+Text of the proof. Note that the phrase ``of Theorem 1'' is optional if it is clear which theorem is being referred to.
+\end{proof}
+The text continues here.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Discussion}
+
+Authors should discuss the results and how they can be interpreted from the perspective of previous studies and of the working hypotheses. The findings and their implications should be discussed in the broadest context possible. Future research directions may also be highlighted.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Conclusions}
+
+This section is not mandatory but can be added to the manuscript if the discussion is unusually long or complex.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Patents}
+
+This section is not mandatory but may be added if there are patents resulting from the work reported in this manuscript.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{6pt} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% optional
+%\supplementary{The following supporting information can be downloaded at \linksupplementary{s1}, Figure S1: title; Table S1: title; Video S1: title.}
+
+% Only for journal Methods and Protocols:
+% If you wish to submit a video article, please do so with any other supplementary material.
+% \supplementary{The following supporting information can be downloaded at \linksupplementary{s1}, Figure S1: title; Table S1: title; Video S1: title. A supporting video article is available at doi: link.}
+
+% Only used for preprtints:
+% \supplementary{The following supporting information can be downloaded at the website of this paper posted on \href{https://www.preprints.org/}{Preprints.org}.}
+
+% Only for journal Hardware:
+% If you wish to submit a video article, please do so with any other supplementary material.
+% \supplementary{The following supporting information can be downloaded at \linksupplementary{s1}, Figure S1: title; Table S1: title; Video S1: title.\vspace{6pt}\\
+%\begin{tabularx}{\textwidth}{lll}
+%\toprule
+%\textbf{Name} & \textbf{Type} & \textbf{Description} \\
+%\midrule
+%S1 & Python script (.py) & Script of python source code used in XX \\
+%S2 & Text (.txt) & Script of modelling code used to make Figure X \\
+%S3 & Text (.txt) & Raw data from experiment X \\
+%S4 & Video (.mp4) & Video demonstrating the hardware in use \\
+%... & ... & ... \\
+%\bottomrule
+%\end{tabularx}
+%}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\authorcontributions{For research articles with several authors, a short paragraph specifying their individual contributions must be provided. The following statements should be used ``Conceptualization, X.X. and Y.Y.; methodology, X.X.; software, X.X.; validation, X.X., Y.Y. and Z.Z.; formal analysis, X.X.; investigation, X.X.; resources, X.X.; data curation, X.X.; writing---original draft preparation, X.X.; writing---review and editing, X.X.; visualization, X.X.; supervision, X.X.; project administration, X.X.; funding acquisition, Y.Y. All authors have read and agreed to the published version of the manuscript.'', please turn to the  \href{http://img.mdpi.org/data/contributor-role-instruction.pdf}{CRediT taxonomy} for the term explanation. Authorship must be limited to those who have contributed substantially to the work~reported.}
+
+\funding{Please add: ``This research received no external funding'' or ``This research was funded by NAME OF FUNDER grant number XXX''. Check carefully that the details given are accurate and use the standard spelling of funding agency names at \url{https://search.crossref.org/funding}, any errors may affect your future funding.}
+
+\institutionalreview{In this section, please add the Institutional Review Board Statement and approval number for studies involving humans or animals. You might choose to exclude this statement if the study did not require ethical approval. Please note that the Editorial Office might ask you for further information. Please add ``The study was conducted in accordance with the Declaration of Helsinki, and approved by the Institutional Review Board (or Ethics Committee) of NAME OF INSTITUTE (protocol code XXX and date of approval).” for studies involving humans OR ``The animal study protocol was approved by the Institutional Review Board (or Ethics Committee) of NAME OF INSTITUTE (protocol code XXX and date of approval).” for studies involving animals OR ``Ethical review and approval were waived for this study due to REASON (please provide a detailed justification).” OR ``Not applicable.” for studies not involving humans or animals.}
+
+\informedconsent{Any research article describing a study involving humans should contain this statement. Please add ``Informed consent was obtained from all subjects involved in the study.'' OR ``Patient consent was waived due to REASON (please provide a detailed justification).'' OR ``Not applicable'' for studies not involving humans. You might also choose to exclude this statement if the study did not involve humans.
+
+Written informed consent for publication must be obtained from participating patients who can be identified (including by the patients themselves). Please state ``Written informed consent has been obtained from the patient(s) to publish this paper.” if applicable.}
+
+\dataavailability{We encourage all authors of articles published in MDPI journals to share their research data. In this section, please provide details regarding where data supporting reported results can be found, including links to publicly archived datasets analyzed or generated during the study. Where no new data were created, or where data are unavailable due to privacy or ethical restrictions, a statement is still required. Suggested Data Availability Statements are available in the section ``MDPI Research Data Policies” at \url{https://www.mdpi.com/ethics}.} 
+
+%\durcstatement{Current research is limited to the [please insert a specific academic field, e.g., XXX], which is beneficial [share benefits and/or primary use] and does not pose a threat to public health or national security. Authors acknowledge the dual-use potential of the research involving xxx and confirm that all necessary precautions have been taken to prevent potential misuse. As an ethical responsibility, authors strictly adhere to relevant national and international laws about DURC. Authors advocate for responsible deployment, ethical considerations, regulatory compliance, and transparent reporting to mitigate misuse risks and foster beneficial outcomes.}
+
+% Only for journal Nursing Reports
+%\publicinvolvement{Please describe how the public (patients, consumers, carers) were involved in the research. Consider reporting against the GRIPP2 (Guidance for Reporting Involvement of Patients and the Public) checklist. If the public were not involved in any aspect of the research add: ``No public involvement in any aspect of this research''.}
+%
+%% Only for journal Nursing Reports
+%\guidelinesstandards{Please add a statement indicating which reporting guideline was used when drafting the report. For example, ``This manuscript was drafted against the XXX (the full name of reporting guidelines and citation) for XXX (type of research) research''. A complete list of reporting guidelines can be accessed via the equator network: \url{https://www.equator-network.org/}.}
+%
+%% Only for journal Nursing Reports
+%\useofartificialintelligence{Please describe in detail any and all uses of artificial intelligence (AI) or AI-assisted tools used in the preparation of the manuscript. This may include, but is not limited to, language translation, language editing and grammar, or generating text. Alternatively, please state that “AI or AI-assisted tools were not used in drafting any aspect of this manuscript”.}
+
+\acknowledgments{In this section, you can acknowledge any support given that is not covered by the author contribution or funding sections. This may include administrative and technical support, or donations in kind (e.g., materials used for experiments). Where GenAI has been used for purposes such as generating text, data, or graphics, or for study design, data collection, analysis, or interpretation of data, please add ``During the preparation of this manuscript/study, the author(s) used [tool name, version information] for the purposes of [description of use]. The authors have reviewed and edited the output and take full responsibility for the content of this publication.”}
+
+\conflictsofinterest{Declare conflicts of interest or state ``The authors declare no conflicts of interest.” Authors must identify and declare any personal circumstances or interests that may be perceived as inappropriately influencing the representation or interpretation of reported research results. Any role of the funders in the design of the study; in the collection, analyses or interpretation of data; in the writing of the manuscript; or in the decision to publish the results must be declared in this section. If there is no role, please state ``The funders had no role in the design of the study; in the collection, analyses, or interpretation of data; in the writing of the manuscript; or in the decision to publish the~results”.} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Optional
+
+%% Only for journal Encyclopedia
+%\entrylink{The Link to this entry published on the encyclopedia platform.}
+
+\abbreviations{Abbreviations}{%
+The following abbreviations are used in this manuscript:\\
+
+\noindent 
+\begin{tabular}{@{}ll}
+MDPI & Multidisciplinary Digital Publishing Institute\\
+DOAJ & Directory of open access journals\\
+TLA   & Three-letter acronym\\
+LD      & Linear dichroism
+\end{tabular}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Optional
+\appendixstart
+\appendix
+\section[\appendixname~\thesection]{}
+\subsection[\appendixname~\thesubsection]{}
+
+The appendix is an optional section that can contain details and data supplemental to the main text---for example, explanations of experimental details that would disrupt the flow of the main text but nonetheless remain crucial to understanding and reproducing the research shown; figures of replicates for experiments of which representative data are shown in the main text can be added here if brief, or as Supplementary Materials. Mathematical proofs of results not central to the paper can be added as an appendix.
+
+\begin{table}[H] 
+\caption{This is a table caption.\label{tab5}}
+%\newcolumntype{C}{>{\centering\arraybackslash}X}
+\begin{tabularx}{\textwidth}{CCC}
+\toprule
+\textbf{Title 1}	& \textbf{Title 2}	& \textbf{Title 3}\\
+\midrule
+Entry 1		& Data			& Data\\
+Entry 2		& Data			& Data\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section[\appendixname~\thesection]{}
+
+All appendix sections must be cited in the main text. In the appendices, figures, tables, etc., should be labeled starting with “A”, e.g., Figure A1, Figure A2, etc.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{adjustwidth}{-\extralength}{0cm}
+%\MDPIprintendnotes % Un-comment to print endnotes (heading: Note / Notes by count)
+
+\reftitle{References}
+% ACS format
+\begin{thebibliography}{999}
+
+\bibitem{Nawi}
+Mat Nawi, M. N.; Lau, J. T. H.
+A Flexible Paper Based Strain Sensors Drawn by Pencil for Low-Cost Pressure Sensing Applications.
+\textit{Bull. Electr. Eng. Inform.} \textbf{2024}, \textit{13} (4), 2381--2387.
+DOI: 10.11591/eei.v13i4.8001.
+
+\bibitem{Deluca}
+De Luca, G.; Bressi, A. C.; Pathan, R.; Pagliarani, N.; Maselli, M.; Greco, F.; Cianchetti, M.
+Soft Robots Proprioception Through Stretchable Laser-Induced Graphene Strain Sensors.
+\textit{Adv. Intell. Syst.} \textbf{2025}, \textit{7} (10), 2401071.
+DOI: 10.1002/aisy.202401071.
+
+\bibitem{Devaraj}
+Devaraj, H.; Giffney, T.; Petit, A.; Assadian, M.; Aw, K.
+The Development of Highly Flexible Stretch Sensors for a Robotic Hand.
+\textit{Robotics} \textbf{2018}, \textit{7} (3), 54.
+DOI: 10.3390/robotics7030054.
+
+\bibitem{Karipoth}
+Karipoth, P.; Pullanchiyodan, A.; Christou, A.; Dahiya, R.
+Graphite-Based Bioinspired Piezoresistive Soft Strain Sensors with Performance Optimized for Low Strain Values.
+\textit{ACS Appl. Mater. Interfaces} \textbf{2021}, \textit{13} (51), 61610--61619.
+DOI: 10.1021/acsami.1c14228.
+
+\bibitem{Kaviguru}
+Kaviguru, M.; Pavithra, T.; Sobana, A.; Naveena, S. M.; Anitha, G.; Suresh, V.; Gangadhara, S.; Venkadesh, T.
+Study of Low-Cost, Flexible Graphite-Based Sensor for Human Finger Movement.
+\textit{IOP Conf. Ser.: Mater. Sci. Eng.} \textbf{2023}, \textit{1291}, 012047.
+DOI: 10.1088/1757-899X/1291/1/012047.
+
+\bibitem{Liao}
+Liao, X.; Liao, Q.; Yan, X.; Liang, Q.; Si, H.; Li, M.; Wu, H.; Cao, S.; Zhang, Y.
+Flexible and Highly Sensitive Strain Sensors Fabricated by Pencil Drawn for Wearable Monitor.
+\textit{Adv. Funct. Mater.} \textbf{2015}, \textit{25} (16), 2395--2401.
+DOI: 10.1002/adfm.201500094.
+
+\bibitem{Khan}
+Khan, S. M. A. J.; Hekiem, N. L. L.; Ralib, A. A. M.; Saidin, N.
+Pencil Graphite on Paper: Facile Approach for Fabrication of Flexible Strain Sensors.
+In \textit{2023 IEEE 9th International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)}; IEEE: Kuala Lumpur, Malaysia, \textbf{2023}; pp 52--57.
+DOI: 10.1109/ICSIMA59853.2023.10373534.
+
+\bibitem{Tabrizi}
+Tabrizi, M.; Gil, I.; Corbalan, M.; Fern{\'a}ndez-Garc{\'i}a, R.
+Flexible Resistive Sensors for Wearable and Ergonomics Applications: A Systematic Review.
+\textit{Sensors} \textbf{2026}, \textit{26} (8), 2563.
+DOI: 10.3390/s26082563.
+
+\bibitem{Shahabuddin}
+Shahabuddin, N. S.; Rachindran, P. K.
+Graphite-on-Paper Based Bending Sensor.
+\textit{J. Phys.: Conf. Ser.} \textbf{2019}, \textit{1174} (1), 012009.
+DOI: 10.1088/1742-6596/1174/1/012009.
+
+\bibitem{Shchegolkov}
+Shchegolkov, A. V.; Shchegolkov, A. V.; Kaminskii, V. V.
+Carbon Nanotubes and Graphene in Polymer Composites for Strain Sensors: Synthesis, Functionalization, and Application.
+\textit{J. Compos. Sci.} \textbf{2026}, \textit{10} (1), 43.
+DOI: 10.3390/jcs10010043.
+
+\end{thebibliography}
+\PublishersNote{}
+\end{adjustwidth}
+\end{document}

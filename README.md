@@ -4,7 +4,7 @@ Academic project in biomechanics, Yachay Tech University, Ecuador.
 
 The project investigates homemade piezoresistive flex sensors made with 8B pencil graphite deposited on fine sandpaper and their integration into a tendon-driven, 3D-printed robotic hand.
 
-**Authors (as listed in the supplied manuscript):** Dennis Benavides, Eduardo Armas and Steeven Eugenio. Confirm the final author list before submission.
+**Authors:** Dennis Benavides, Eduardo Armas and Steeven Eugenio.
 
 ## Current implementation
 
@@ -38,4 +38,4 @@ Assignment targets: latency <150 ms, mean absolute angular error <10 degrees, at
 
 Reported material cost: USD 66.86 (sensor materials and tools: 6.35; robotic hand: 60.51). See [BOM](Documentation/Bill_of_Materials.csv).
 
-Before final submission: add the missing editable CAD sources and confirm the STL set is complete, reconcile the wiring, verify the fifth independent input or disclose the limitation, add real measurements and the final paper PDF. See [submission checklist](SUBMISSION_CHECKLIST.md). Confirm permission and attribution for third-party CAD assets before public upload.
+

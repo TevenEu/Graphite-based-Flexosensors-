@@ -1,0 +1,5 @@
+version,flash_bytes,flash_capacity_bytes,flash_percent,flash_remaining_bytes,static_sram_bytes,sram_capacity_bytes,static_sram_percent,sram_remaining_bytes,offline_accuracy_reported_percent,physical_testing
+V2,17558,32256,54.43,14698,436,2048,21.29,1612,59.17,qualitative
+V3 MAX,29934,32256,92.8,2322,436,2048,21.29,1612,55.0,qualitative
+V4 HYBRID,26990,32256,83.67,5266,436,2048,21.29,1612,58.33,qualitative
+V5 LDA,8286,32256,25.69,23970,856,2048,41.8,1192,75.0,pending

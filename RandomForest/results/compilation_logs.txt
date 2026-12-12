@@ -1,0 +1,17 @@
+Transcribed from operator-provided Arduino IDE output; screenshots not supplied.
+
+V2
+El Sketch usa 17558 bytes (54%) del espacio de almacenamiento de programa. El máximo es 32256 bytes.
+Las variables Globales usan 436 bytes (21%) de la memoria dinámica, dejando 1612 bytes para las variables locales. El máximo es 2048 bytes.
+
+V3 MAX
+El Sketch usa 29934 bytes (92%) del espacio de almacenamiento de programa. El máximo es 32256 bytes.
+Las variables Globales usan 436 bytes (21%) de la memoria dinámica, dejando 1612 bytes para las variables locales. El máximo es 2048 bytes.
+
+V4 HYBRID
+El Sketch usa 26990 bytes (83%) del espacio de almacenamiento de programa. El máximo es 32256 bytes.
+Las variables Globales usan 436 bytes (21%) de la memoria dinámica, dejando 1612 bytes para las variables locales. El máximo es 2048 bytes.
+
+V5 LDA
+El Sketch usa 8286 bytes (25%) del espacio de almacenamiento de programa. El máximo es 32256 bytes.
+Las variables Globales usan 856 bytes (41%) de la memoria dinámica, dejando 1192 bytes para las variables locales. El máximo es 2048 bytes.
